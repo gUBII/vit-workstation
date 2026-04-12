@@ -1,0 +1,34 @@
+# Credentials — never commit
+tools/.env
+.env
+*.env
+**/.env
+
+# macOS
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# Original source files (copyright VIT materials)
+sources/
+
+# Archived submitted assessments (academic integrity)
+archive/
+
+# Claude Code local settings (personal paths/permissions)
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Temp / editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
