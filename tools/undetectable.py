@@ -33,7 +33,7 @@ SERVICE_URLS = {
 
 def _request(method: str, url: str, headers: dict | None = None,
              body: dict | None = None, raw_body: bytes | None = None,
-             timeout: int = 30) -> dict | str:
+             timeout: int = 90) -> dict | str:
     """Generic HTTP request returning parsed JSON or raw text."""
     hdrs = headers or {}
     hdrs.setdefault("User-Agent", "UndetectableCLI/1.0")
