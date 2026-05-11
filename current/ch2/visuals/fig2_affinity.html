@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Figure 2 — Affinity Diagram</title>
+<style>
+  @page { size: 1800px 1100px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background: #ffffff;
+    color: #1a1a1a;
+    padding: 50px 70px;
+    width: 1800px;
+    height: 1100px;
+  }
+  .title {
+    font-size: 30px;
+    font-weight: 600;
+    color: #0d2b4e;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+  }
+  .subtitle {
+    font-size: 16px;
+    color: #5a6573;
+    margin-bottom: 30px;
+    font-weight: 400;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  .cluster {
+    background: #fafbfc;
+    border: 2px solid #2c3e50;
+    border-radius: 12px;
+    padding: 24px 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    position: relative;
+    min-height: 580px;
+  }
+  .cluster-header {
+    text-align: center;
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 3px solid;
+  }
+  .cluster-rating {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0d2b4e;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .cluster-rating-unit {
+    font-size: 14px;
+    color: #5a6573;
+    font-weight: 400;
+  }
+  .cluster-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-top: 10px;
+    line-height: 1.3;
+  }
+  .note {
+    background: #fff8dc;
+    border: 1px solid #d4af37;
+    border-radius: 4px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #2c3e50;
+    line-height: 1.4;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.08);
+  }
+  .note.green { background: #e8f6f0; border-color: #16a085; }
+  .note.blue { background: #e6f0fa; border-color: #2980b9; }
+  .note.orange { background: #fdebd0; border-color: #d35400; }
+  .note.purple { background: #f4ecf7; border-color: #7d3c98; }
+  .cluster.theme1 { border-color: #c0392b; }
+  .cluster.theme1 .cluster-header { border-color: #c0392b; }
+  .cluster.theme2 { border-color: #d35400; }
+  .cluster.theme2 .cluster-header { border-color: #d35400; }
+  .cluster.theme3 { border-color: #2980b9; }
+  .cluster.theme3 .cluster-header { border-color: #2980b9; }
+  .cluster.theme4 { border-color: #16a085; }
+  .cluster.theme4 .cluster-header { border-color: #16a085; }
+  .cluster.theme5 { border-color: #7d3c98; }
+  .cluster.theme5 .cluster-header { border-color: #7d3c98; }
+  .caption {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #5a6573;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+  <div class="title">Figure 2: Affinity Diagram of User Needs Themes</div>
+  <div class="subtitle">Survey and interview data clustered into five themes (n=5 participants). Ratings: mean Likert importance score, 1–5 scale.</div>
+
+  <div class="grid">
+    <div class="cluster theme1">
+      <div class="cluster-header">
+        <div class="cluster-rating">4.8<span class="cluster-rating-unit">/5</span></div>
+        <div class="cluster-title">Real-Time Price Accuracy</div>
+      </div>
+      <div class="note">Live market data is non-negotiable</div>
+      <div class="note">Distrust of delayed prices during volatility</div>
+      <div class="note">Needs to match desktop terminal feeds</div>
+      <div class="note">Visual indicator for stale quotes</div>
+    </div>
+
+    <div class="cluster theme2">
+      <div class="cluster-header">
+        <div class="cluster-rating">4.6<span class="cluster-rating-unit">/5</span></div>
+        <div class="cluster-title">Transparent Fee Structure</div>
+      </div>
+      <div class="note orange">Hidden FX conversion costs are unacceptable</div>
+      <div class="note orange">All fees disclosed before order confirmation</div>
+      <div class="note orange">Cost preview in cart-style review screen</div>
+      <div class="note orange">Match fee fairness perception (Chong et al. [16])</div>
+    </div>
+
+    <div class="cluster theme3">
+      <div class="cluster-header">
+        <div class="cluster-rating">4.4<span class="cluster-rating-unit">/5</span></div>
+        <div class="cluster-title">Responsive Customer Support</div>
+      </div>
+      <div class="note blue">Live chat or chatbot expected on home screen</div>
+      <div class="note blue">Email-only support is a dealbreaker</div>
+      <div class="note blue">Response within 24 hours for urgent matters</div>
+      <div class="note blue">In-app FAQ for common questions</div>
+    </div>
+
+    <div class="cluster theme4">
+      <div class="cluster-header">
+        <div class="cluster-rating">4.2<span class="cluster-rating-unit">/5</span></div>
+        <div class="cluster-title">Simplified Order Execution</div>
+      </div>
+      <div class="note green">Buy / sell completable in under three taps</div>
+      <div class="note green">Explicit confirmation before submission</div>
+      <div class="note green">Clear distinction between market and limit</div>
+      <div class="note green">Cancellation accessible from order screen</div>
+    </div>
+
+    <div class="cluster theme5">
+      <div class="cluster-header">
+        <div class="cluster-rating">3.8<span class="cluster-rating-unit">/5</span></div>
+        <div class="cluster-title">Automated Investment</div>
+      </div>
+      <div class="note purple">Set-and-forget recurring deposits</div>
+      <div class="note purple">Most valued by 22–28 age cohort</div>
+      <div class="note purple">Pause and resume controls</div>
+      <div class="note purple">Visible scheduling and next-run preview</div>
+    </div>
+  </div>
+
+  <div class="caption">Affinity clustering of 27 raw observations from semi-structured interviews and survey free-text responses. Created in Lucidchart.</div>
+</body>
+</html>

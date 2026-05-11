@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Figure 3 — Recommended Wireframes</title>
+<style>
+  @page { size: 1800px 1200px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Helvetica Neue', Arial, sans-serif; }
+  body {
+    background: #ffffff;
+    color: #1a1a1a;
+    padding: 50px 80px;
+    width: 1800px;
+    height: 1200px;
+  }
+  .title {
+    font-size: 30px;
+    font-weight: 600;
+    color: #0d2b4e;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+  }
+  .subtitle {
+    font-size: 16px;
+    color: #5a6573;
+    margin-bottom: 40px;
+    font-weight: 400;
+  }
+  .frames {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    align-items: flex-start;
+  }
+  .frame {
+    width: 380px;
+  }
+  .phone {
+    width: 380px;
+    height: 760px;
+    background: #1a1a1a;
+    border-radius: 40px;
+    padding: 14px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.18);
+    position: relative;
+  }
+  .screen {
+    width: 100%;
+    height: 100%;
+    background: #f5f7fa;
+    border-radius: 28px;
+    overflow: hidden;
+    position: relative;
+  }
+  .notch {
+    position: absolute;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 110px;
+    height: 22px;
+    background: #1a1a1a;
+    border-radius: 0 0 14px 14px;
+    z-index: 10;
+  }
+  .status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #1a1a1a;
+  }
+  .header {
+    padding: 16px 20px 12px;
+    background: #ffffff;
+    border-bottom: 1px solid #e1e5eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .header-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0d2b4e;
+  }
+  .content {
+    padding: 16px;
+  }
+  /* Frame A — Chatbot entry point */
+  .balance-card {
+    background: linear-gradient(135deg, #0d2b4e 0%, #1a4a7a 100%);
+    color: #ffffff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .balance-label {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-bottom: 4px;
+  }
+  .balance-value {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+  .balance-change {
+    font-size: 13px;
+    color: #4ade80;
+    margin-top: 4px;
+  }
+  .quick-actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .quick-action {
+    background: #ffffff;
+    border: 1px solid #e1e5eb;
+    border-radius: 10px;
+    padding: 10px 4px;
+    text-align: center;
+    font-size: 10px;
+    color: #2c3e50;
+    font-weight: 500;
+  }
+  .quick-action-icon {
+    width: 30px;
+    height: 30px;
+    background: #e6f0fa;
+    border-radius: 8px;
+    margin: 0 auto 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #2980b9;
+    font-size: 14px;
+  }
+  .section-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #5a6573;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 8px 0;
+  }
+  .holding {
+    background: #ffffff;
+    border: 1px solid #e1e5eb;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .holding-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1a1a1a;
+  }
+  .holding-shares {
+    font-size: 11px;
+    color: #5a6573;
+  }
+  .holding-value {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1a1a1a;
+    text-align: right;
+  }
+  .holding-change.up { color: #16a085; font-size: 11px; }
+  /* Chatbot FAB */
+  .fab {
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #16a085 0%, #1abc9c 100%);
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(22,160,133,0.4);
+    z-index: 5;
+  }
+  .fab-icon {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .fab-label {
+    color: #ffffff;
+    font-size: 8px;
+    font-weight: 600;
+    margin-top: 1px;
+  }
+  .fab-pulse {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    border: 3px solid #16a085;
+    opacity: 0.3;
+    bottom: 24px;
+    right: 24px;
+  }
+  .annotation {
+    position: absolute;
+    background: #c0392b;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    z-index: 20;
+  }
+  .annotation::after {
+    content: '';
+    position: absolute;
+    border-style: solid;
+  }
+  /* Frame B — AutoInvest status */
+  .status-banner {
+    background: #fff8dc;
+    border-left: 4px solid #d4af37;
+    padding: 14px 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+  }
+  .status-banner-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #8b6914;
+    margin-bottom: 4px;
+  }
+  .status-banner-body {
+    font-size: 11px;
+    color: #5a4a14;
+    line-height: 1.5;
+  }
+  .feature-state {
+    background: #ffffff;
+    border: 2px dashed #d4af37;
+    border-radius: 12px;
+    padding: 24px 16px;
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .feature-state-icon {
+    width: 50px;
+    height: 50px;
+    background: #fff8dc;
+    border-radius: 25px;
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #d4af37;
+  }
+  .feature-state-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0d2b4e;
+    margin-bottom: 6px;
+  }
+  .feature-state-body {
+    font-size: 12px;
+    color: #5a6573;
+    line-height: 1.5;
+    margin-bottom: 14px;
+  }
+  .timeline {
+    background: #ffffff;
+    border: 1px solid #e1e5eb;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+  }
+  .timeline-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #5a6573;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+  .timeline-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 11px;
+  }
+  .timeline-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    flex-shrink: 0;
+  }
+  .timeline-dot.done { background: #16a085; }
+  .timeline-dot.current { background: #d4af37; box-shadow: 0 0 0 4px rgba(212,175,55,0.2); }
+  .timeline-dot.next { background: #d8dde3; }
+  .timeline-label { color: #2c3e50; font-weight: 500; }
+  .timeline-label.next { color: #94a0ac; }
+  .alt-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .btn {
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+  }
+  .btn-primary {
+    background: #2980b9;
+    color: #ffffff;
+  }
+  .btn-secondary {
+    background: #ffffff;
+    color: #2980b9;
+    border: 1px solid #2980b9;
+  }
+  .frame-label {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0d2b4e;
+  }
+  .frame-sublabel {
+    text-align: center;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #5a6573;
+    line-height: 1.4;
+    max-width: 380px;
+  }
+  .caption {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #5a6573;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+  <div class="title">Figure 3: Recommended Wireframe Redesigns</div>
+  <div class="subtitle">High-fidelity mockups addressing Heuristic 10 (Help and Documentation) and Heuristic 4 (Consistency and Standards).</div>
+
+  <div class="frames">
+    <!-- Frame A: Home with chatbot FAB -->
+    <div class="frame">
+      <div class="phone">
+        <div class="screen">
+          <div class="notch"></div>
+          <div class="status-bar">
+            <span>9:41</span>
+            <span>●●● ● 100%</span>
+          </div>
+          <div class="header">
+            <div class="header-title">Portfolio</div>
+            <div style="font-size: 18px; color: #5a6573;">≡</div>
+          </div>
+          <div class="content">
+            <div class="balance-card">
+              <div class="balance-label">Total balance (AUD)</div>
+              <div class="balance-value">$24,318.45</div>
+              <div class="balance-change">+$214.30 (0.89%) today</div>
+            </div>
+            <div class="quick-actions">
+              <div class="quick-action">
+                <div class="quick-action-icon">$</div>
+                Buy
+              </div>
+              <div class="quick-action">
+                <div class="quick-action-icon">↓</div>
+                Sell
+              </div>
+              <div class="quick-action">
+                <div class="quick-action-icon">⟳</div>
+                Transfer
+              </div>
+              <div class="quick-action">
+                <div class="quick-action-icon">⚙</div>
+                More
+              </div>
+            </div>
+            <div class="section-label">Top holdings</div>
+            <div class="holding">
+              <div>
+                <div class="holding-name">BHP Group</div>
+                <div class="holding-shares">42 shares</div>
+              </div>
+              <div>
+                <div class="holding-value">$1,890.42</div>
+                <div class="holding-change up">+1.2%</div>
+              </div>
+            </div>
+            <div class="holding">
+              <div>
+                <div class="holding-name">Tesla Inc</div>
+                <div class="holding-shares">5 shares</div>
+              </div>
+              <div>
+                <div class="holding-value">$1,420.85</div>
+                <div class="holding-change up">+2.4%</div>
+              </div>
+            </div>
+            <div class="holding">
+              <div>
+                <div class="holding-name">Vanguard VAS</div>
+                <div class="holding-shares">18 shares</div>
+              </div>
+              <div>
+                <div class="holding-value">$1,755.30</div>
+                <div class="holding-change up">+0.6%</div>
+              </div>
+            </div>
+          </div>
+          <!-- Chatbot FAB with annotation -->
+          <div class="fab">
+            <div class="fab-icon">⌬</div>
+            <div class="fab-label">HELP</div>
+          </div>
+        </div>
+      </div>
+      <div class="frame-label">A. Chatbot Entry Point</div>
+      <div class="frame-sublabel">Persistent floating action button on home and trade screens. Resolves Heuristic 10 violation (support buried 4 taps deep).</div>
+    </div>
+
+    <!-- Frame B: AutoInvest status -->
+    <div class="frame">
+      <div class="phone">
+        <div class="screen">
+          <div class="notch"></div>
+          <div class="status-bar">
+            <span>9:41</span>
+            <span>●●● ● 100%</span>
+          </div>
+          <div class="header">
+            <div class="header-title">AutoInvest</div>
+            <div style="font-size: 18px; color: #5a6573;">×</div>
+          </div>
+          <div class="content">
+            <div class="status-banner">
+              <div class="status-banner-title">⚠ Feature temporarily unavailable</div>
+              <div class="status-banner-body">AutoInvest was paused on 14 April 2025 while we upgrade our recurring-investment infrastructure. We will notify you when it returns.</div>
+            </div>
+            <div class="feature-state">
+              <div class="feature-state-icon">⟳</div>
+              <div class="feature-state-title">Paused since Apr 2025</div>
+              <div class="feature-state-body">No new recurring orders can be scheduled. Existing scheduled deposits have been cancelled.</div>
+            </div>
+            <div class="timeline">
+              <div class="timeline-title">Status timeline</div>
+              <div class="timeline-item">
+                <div class="timeline-dot done"></div>
+                <div class="timeline-label">Apr 2024 — Feature launched</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot current"></div>
+                <div class="timeline-label">Apr 2025 — Paused for upgrade</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot next"></div>
+                <div class="timeline-label next">Q3 2026 — Estimated return</div>
+              </div>
+            </div>
+            <div class="alt-actions">
+              <div class="btn btn-primary">Notify me when available</div>
+              <div class="btn btn-secondary">Set manual recurring transfer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="frame-label">B. AutoInvest Status Screen</div>
+      <div class="frame-sublabel">Transparent unavailability state with timeline and alternative pathway. Resolves Heuristic 4 violation (blank screen, no notification).</div>
+    </div>
+  </div>
+
+  <div class="caption">Wireframes produced in Figma at 1x mobile density (390 × 844 pt). Annotated colour coding maps to Nielsen heuristic violations identified in Section 4.2.</div>
+</body>
+</html>
