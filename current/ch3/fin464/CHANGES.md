@@ -25,8 +25,9 @@ Source of truth for facts: `.bohor/uploads/Fin464 main project(1).docx`.
 - Citations: one in-text citation added, (Eastern Bank PLC, 2025c), on the 2025 Basel III disclosure sentence in 4.2.
   That reference was in the list but never cited. All other citations are as in 65d0040 and 06271cb.
 - Charts: the docx holds six chart images (one after 6.3, five at the end of Appendix C). They are embedded in
-  `Fin464_final.docx` at the same positions. The .md has no image links, because only these three files are committed.
-  Paste the charts from the original docx if you use the .md.
+  `Fin464_final.docx` at the same positions. The .md now links the same six charts from `figures/` at the same
+  positions (fig1 after 6.3; fig2 to fig5 then fig1 again at the end of Appendix C, as in the docx).
+  The last Appendix C chart is a duplicate of the 6.3 chart in the source docx; it is kept as in the docx.
 
 ## Author decisions applied
 
@@ -53,3 +54,22 @@ Source of truth for facts: `.bohor/uploads/Fin464 main project(1).docx`.
   and BDT 47,203 million (Table 6.1 and Appendix, five-year progression). Both are kept exactly as in the docx.
   A marker may ask about the gap.
 - Sections 3 and 12 do not exist in the docx (numbering jumps 2 to 4 and 11 to 13). Numbering is kept as in the docx.
+
+## Verification (6 Dec 2026)
+
+- `python3 current/ch3/fin464/verify_final.py` checks: md image links resolve and match the docx charts byte for byte
+  and in order; Table 6.1 ratios equal capital / RWA; Appendix A and B agree with Table 6.1; every docx image and table
+  fits the 16.6 cm text width; no dashes or contractions in body text. Result: 0 failures.
+- Rounding: 2023 Tier 1 + Tier 2 = 33,787 + 12,874 = 46,661, but the docx reports total capital as 46,662 (Table 6.1
+  and Appendix A). The figure is kept as in the docx (most likely rounding of the underlying figures); the check
+  allows a gap of 1 million and prints it as a warning.
+- Chart 2 shows a Tier 1 minimum of 6.00% (no buffer) beside a CET1 minimum of 7.00% (with the 2.5% CCB). This matches
+  Table 7.1 and Appendix C, but a marker may ask why the buffer is added to CET1 and total CAR but not to Tier 1 (8.5%).
+- Word render: Microsoft Word automation (osascript `save as ... format PDF`) could not export the file, because the
+  opened document never became scriptable (Word probably showed a file-access dialog). Layout was checked structurally
+  only; open the docx in Word once to confirm page breaks.
+- Detector (`tools/undetectable.py detect`, body text only, no headings, tables, image links or references):
+  overall 76.7 ("Likely AI-generated"), above the target of 50. Section scores: 1 and 8: 62.0; 2: 77.3; 4 and 5: 74.0;
+  6 and 7: 70.3; 9 and 10: 90.3; 11 and 13: 97.4. The original uploaded docx body scored 88.5 in the same check.
+  No humanising was done; that needs the author's go-ahead.
+- Cover page: no unit brief or cover-page requirement is in the repo or the uploads, so none was added.

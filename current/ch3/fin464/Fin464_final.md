@@ -272,6 +272,8 @@ Throughout the five years, EBL kept its CAR above Bangladesh Bank's minimum requ
 
 Overall, the upward trend in CAR suggests that EBL has strengthened its regulatory capital while expanding its risk exposure. This supports its capacity to absorb potential losses and maintain financial stability.
 
+![EBL's Capital Adequacy Ratio, 2021 to 2025, bank-only basis](figures/fig1_car_trend_bank_only.png)
+
 # 7. Capital Buffer and Regulatory Compliance Assessment
 
 ## 7.1 Capital Conservation Buffer (CCB)
@@ -443,6 +445,16 @@ Therefore, EBL's CAR in 2025 was 15.49%.
 | Total CAR (including CCB) | 12.50% | 15.49% | Compliant |
 
 Note: EBL reported no Additional Tier 1 (AT1) capital in 2025. Therefore, its Tier 1 ratio and CET1 ratio were equal.
+
+![EBL 2025 capital ratios vs regulatory requirements](figures/fig2_ratios_vs_requirements_2025.png)
+
+![EBL risk-weighted assets, 2021 to 2025](figures/fig3_rwa_2021_2025.png)
+
+![EBL Tier 1 and Tier 2 capital, 2021 to 2025](figures/fig4_tier1_tier2_2021_2025.png)
+
+![EBL Capital Adequacy Ratio, 2021 to 2025](figures/fig5_car_trend_2021_2025.png)
+
+![EBL's Capital Adequacy Ratio, 2021 to 2025, bank-only basis](figures/fig1_car_trend_bank_only.png)
 
 # References
 
