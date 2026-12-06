@@ -54,3 +54,38 @@ These two paragraphs read as instructions to the writer, not report content, so 
 7. **Section numbering** runs 1, 8, 2, 4, 5, 6, 7, 9, 10, 11, 13 (3 and 12 missing, Methodology numbered 8). Headings were left untouched under the edit rules.
 8. Table 1 says "General public" but the text says "general shareholders". Minor.
 9. PDF pages 21 and 22 have no extractable text, so they probably hold charts. They are not in the Markdown and must be re-inserted before export.
+
+---
+
+# Sections 1–2 rewrite (`fin464_humanized_sections_1-2.md`)
+
+Source: `.bohor/uploads/Fin464 main project(1).docx`. This is a fuller plain-English rewrite of 1.1, 1.2, 2.1 and 2.2, not the word-swap-only pass above. Headings, Table 1, Table 2 and their source lines are unchanged. "8. Research Methodology", which sits between Sections 1 and 2 in the docx, is out of scope and not included. One filler sentence with no facts was cut from Market Position.
+
+## Facts
+
+Every number in the source sections appears in the output and no new number was added (checked by script).
+
+## Citations
+
+The docx body cites `(Bangladesh Bank, 2014)` and `(Eastern Bank PLC, 2025)`, but its reference list only has 2014a/2014b and 2025a/2025b/2025c. Each citation was matched to the reference entry that fits the report the text names:
+
+| Claim | Docx citation | Output citation | Basis |
+|---|---|---|---|
+| Basel III framework | (BCBS, 2011) | (Basel Committee on Banking Supervision [BCBS], 2011) | APA first-use form |
+| BRPD Circular No. 18 and guidelines | (Bangladesh Bank, 2014) | (Bangladesh Bank, 2014a, 2014b) | 2014a = circular, 2014b = guidelines |
+| Bank history and services | (Eastern Bank PLC, 2025) | (Eastern Bank PLC, 2025b) | Same as pass above. **Author to confirm** |
+| Shareholding at 31 Dec 2025 | none ("2025 Annual Report" named) | (Eastern Bank PLC, 2025b) | 2025b = Annual report 2025 |
+| Branch and machine counts | none ("2024 Annual Report" named) | (Eastern Bank PLC, 2025a) | 2025a = Annual report 2024 |
+| Offshore, Guangzhou office; subsidiaries | (Eastern Bank PLC, 2024; Eastern Bank PLC, 2025) | (Eastern Bank PLC, 2024, 2025b) | Same as pass above. **Author to confirm 2025a vs 2025b** |
+| Assets, deposits, CRAR 14.88%, NPL 2.42% | (Eastern Bank PLC, 2025) | (Eastern Bank PLC, n.d.) | "2025 corporate profile" is listed as n.d. |
+| Market shares, swaps, securities, digital rivalry | (Eastern Bank PLC, 2024) | (Eastern Bank PLC, 2024) | Unchanged |
+| Inflation, sector asset quality | none ("Financial Stability Report 2025" named) | (Bangladesh Bank, 2025) | Matches reference entry |
+
+No direct quotes appear in either the source or the output, so no quotes could have been invented. The EBL and Bangladesh Bank source PDFs were not opened, so none of the figures has been checked against them.
+
+## Open items
+
+1. Table 1 says "General public" while the text says "general shareholders". Both are kept as in the source.
+2. The 14.88% CRAR is consolidated, while later sections use the solo 15.49%. A short clause could explain the difference. Not added, because it would be new content.
+3. "Barisal" is kept as written. The official spelling is now "Barishal".
+4. Pointers "(Table 1)" and "(Table 2)" were added in the body.
