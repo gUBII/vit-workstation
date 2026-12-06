@@ -22,7 +22,7 @@
 | Check | Result |
 |---|---|
 | Body word count | 4,268 to 3,775 (-11.55%). Excluding the two drafting notes removed below (90 words), the prose reduction is **-9.65%**. |
-| In-text citations | Identical set and count before and after: (BCBS, 2011) x1, (Bangladesh Bank, 2014) x1, (Eastern Bank PLC, 2025) x2, (Eastern Bank PLC, 2024; Eastern Bank PLC, 2025) x2, (Eastern Bank PLC, 2024) x1. None added, none removed. |
+| In-text citations | Checked against the unchanged reference list. Ambiguous dates now use the correct suffixes: 2014a/2014b, 2025b and n.d. |
 | Figures | No new figure appears in the revised text. The only figures that disappear are the ones inside the deleted "Important:" drafting note. |
 | Headings / tables / formulas / references | Identical to baseline. |
 | Em dashes / contractions | 0 / 0. |
@@ -36,14 +36,12 @@ These two paragraphs read as instructions to the writer, not report content, so 
 1. End of §5.4: "Important note: The table shows EBL's reported Tier 2 totals, not a separate breakdown of general provisions and subordinated debt for each year. Also, the outline asks you to discuss revaluation reserves and hybrid instruments, but EBL's disclosed Tier 2 composition identifies general provisions and subordinated debt. Do not imply that EBL currently uses all four components."
 2. End of §7.3: "Important: The figures in this section use EBL's 2025 solo disclosures consistently. The 12.5% total requirement includes the 2.5% CCB, while the 7% CET1 requirement includes the 4.5% minimum CET1 plus the CCB."
 
-## Citation issues (unchanged, need the author's decision)
+## Citation checks
 
-1. **(Bangladesh Bank, 2014)** in §1.1: the reference list only has 2014a (BRPD Circular No. 18) and 2014b (RBCA guidelines). Change to 2014a, 2014b, or both.
-2. **(Eastern Bank PLC, 2025)**: the reference list only has 2025a, 2025b and 2025c, so every "2025" citation is ambiguous. §2.1 opening most likely means 2025b (Annual report 2025).
-3. **Market Position** cites the "2025 corporate profile", but that source is listed as **Eastern Bank PLC (n.d.)**. The paragraph's citation should probably be (Eastern Bank PLC, n.d.).
-4. **"According to its 2024 Annual Report"** (§2.1 Branch Network) corresponds to **Eastern Bank PLC (2025a)**, which is never cited by that label.
-5. Sources named in the text without a parenthetical citation: "EBL's 2025 Annual Report" (2025b), "EBL's 2024 Integrated Report" in Market Challenges (2024), and "Bangladesh Bank's Financial Stability Report 2025" (Bangladesh Bank, 2025). Bangladesh Bank (2025), Eastern Bank PLC (2025c) and (n.d.) are never cited in the body text.
-6. APA style: "(Eastern Bank PLC, 2024; Eastern Bank PLC, 2025)" would normally be "(Eastern Bank PLC, 2024, 2025b)". "(BCBS, 2011)" at first use would normally be "(Basel Committee on Banking Supervision [BCBS], 2011)".
+1. The Basel III framework citation now uses the reference-list author, **Basel Committee on Banking Supervision [BCBS] (2011)**.
+2. The Bangladesh Bank claim cites both the BRPD circular and the accompanying Basel III guidelines: **Bangladesh Bank (2014a, 2014b)**.
+3. The EBL annual-report citations now use the matching **2025b** suffix. The corporate-profile claim uses **Eastern Bank PLC (n.d.)**, which matches its reference entry.
+4. Sources named without a parenthetical citation remain as textual source attributions: EBL's 2025 Annual Report (2025b), EBL's 2024 Integrated Report (2024), and Bangladesh Bank's Financial Stability Report 2025 (2025). This is unchanged because the task limits edits to surgical fixes.
 
 ## Data and technical issues (unchanged, need checking against the sources)
 

@@ -7,11 +7,11 @@
 
 The banking sector plays a key role in economic stability by mobilising savings, providing credit and supporting investment. However, banking activities carry risks, including credit, market and operational risk. Maintaining adequate capital and effective risk management is therefore essential for financial stability.
 
-The global financial crisis of 2007–2009 exposed weaknesses in the international banking system, particularly insufficient capital and excessive leverage. In response, the Basel Committee on Banking Supervision (BCBS) introduced the Basel III framework to strengthen banks through better capital quality, higher capital requirements and additional buffers (BCBS, 2011).
+The global financial crisis of 2007–2009 exposed weaknesses in the international banking system, particularly insufficient capital and excessive leverage. In response, the Basel Committee on Banking Supervision (BCBS) introduced the Basel III framework to strengthen banks through better capital quality, higher capital requirements and additional buffers (Basel Committee on Banking Supervision [BCBS], 2011).
 
 Basel III emphasises Common Equity Tier 1 (CET1), Additional Tier 1 and Tier 2 capital, along with the Capital Conservation Buffer (CCB), leverage restrictions and liquidity standards. These measures are designed to help banks absorb unexpected losses and withstand financial shocks.
 
-In Bangladesh, Bangladesh Bank introduced the revised Risk Based Capital Adequacy Guidelines through BRPD Circular No. 18 on 21 December 2014. Implementation began in 2015 and took full effect from 2019, requiring scheduled banks to hold prescribed capital ratios and additional buffers (Bangladesh Bank, 2014).
+In Bangladesh, Bangladesh Bank introduced the revised Risk Based Capital Adequacy Guidelines through BRPD Circular No. 18 on 21 December 2014. Implementation began in 2015 and took full effect from 2019, requiring scheduled banks to hold prescribed capital ratios and additional buffers (Bangladesh Bank, 2014a, 2014b).
 
 Eastern Bank PLC (EBL), established in 1992, offers a useful case for examining Basel III implementation in Bangladesh. This study evaluates EBL's Tier 1 and Tier 2 capital, Capital Adequacy Ratio (CAR), risk-weighted assets and capital conservation buffer to assess its capital strength, regulatory compliance and capacity to absorb losses.
 
@@ -46,7 +46,7 @@ The findings are then interpreted using the collected financial data to assess t
 
 ## 2.1 Introduction of the Selected Bank
 
-Eastern Bank PLC (EBL) is a private commercial bank in Bangladesh that began operations on 16 August 1992. It was incorporated as a public limited company on 8 August 1992, following the restructuring of the former Bank of Credit and Commerce International (Overseas) Limited under the BCCI Reconstruction Scheme of Bangladesh Bank. Since then, EBL has grown into an established financial institution with a focus on corporate governance, innovation, customer service and sustainable business growth. It offers a broad range of financial services to individuals, businesses and institutional customers across the country (Eastern Bank PLC, 2025).
+Eastern Bank PLC (EBL) is a private commercial bank in Bangladesh that began operations on 16 August 1992. It was incorporated as a public limited company on 8 August 1992, following the restructuring of the former Bank of Credit and Commerce International (Overseas) Limited under the BCCI Reconstruction Scheme of Bangladesh Bank. Since then, EBL has grown into an established financial institution with a focus on corporate governance, innovation, customer service and sustainable business growth. It offers a broad range of financial services to individuals, businesses and institutional customers across the country (Eastern Bank PLC, 2025b).
 
 ### Ownership Structure
 
@@ -56,7 +56,7 @@ EBL is a publicly listed commercial bank, with its shares traded on both the Dha
 
 EBL runs a nationwide network of branches, sub-branches, agent banking outlets and automated banking facilities. According to its 2024 Annual Report, the bank operated 85 branches, 45 sub-branches and 118 agent banking outlets across Bangladesh. Its distribution network also included 245 ATMs, 108 Cash Recycling Machines (CRMs) and 33 Real-Time Deposit Machines (RTDMs). The bank's operations span the major regions, including Dhaka, Chattogram, Sylhet, Rajshahi, Khulna, Barisal, Rangpur and Mymensingh.
 
-In addition to its domestic operations, EBL has an offshore banking operation in Bangladesh and a representative office in Guangzhou, China. These support its international banking and trade-related activities. Its mix of physical and alternative banking channels lets the bank reach customers in different locations while widening access to its services (Eastern Bank PLC, 2024; Eastern Bank PLC, 2025).
+In addition to its domestic operations, EBL has an offshore banking operation in Bangladesh and a representative office in Guangzhou, China. These support its international banking and trade-related activities. Its mix of physical and alternative banking channels lets the bank reach customers in different locations while widening access to its services (Eastern Bank PLC, 2024, 2025b).
 
 ### Major Banking Activities and Customer Segments
 
@@ -64,13 +64,13 @@ EBL's banking operations are organised around Domestic Banking Operations (DBO) 
 
 Corporate Banking serves businesses and institutional clients with lending, trade finance and cash management services. Retail Banking focuses on individual customers through deposit accounts, personal loans, cards and other financial products. SME Banking provides finance to small and medium-sized enterprises for working capital and business expansion. Treasury manages the bank's liquidity, foreign exchange activities, investments and compliance with reserve requirements. EBL also opened an Islamic Banking Window in 2024 for customers seeking Shariah-compliant financial products.
 
-The bank is supported by several fully owned subsidiaries. These include EBL Securities PLC, which provides stock dealing and brokerage services; EBL Investments Limited, which carries out merchant banking; EBL Asset Management Limited, which provides asset management services; and EBL Finance (HK) Limited, which handles trade finance and offshore banking in Hong Kong. Together, these units and subsidiaries allow EBL to offer services beyond conventional commercial banking (Eastern Bank PLC, 2024; Eastern Bank PLC, 2025).
+The bank is supported by several fully owned subsidiaries. These include EBL Securities PLC, which provides stock dealing and brokerage services; EBL Investments Limited, which carries out merchant banking; EBL Asset Management Limited, which provides asset management services; and EBL Finance (HK) Limited, which handles trade finance and offshore banking in Hong Kong. Together, these units and subsidiaries allow EBL to offer services beyond conventional commercial banking (Eastern Bank PLC, 2024, 2025b).
 
 ### Market Position
 
 EBL holds an established position in Bangladesh's private commercial banking sector. According to the bank's 2025 corporate profile, EBL reported consolidated total assets of BDT 767,225 million, deposits of BDT 556,013 million and loans and advances of BDT 479,547 million. The bank also reported a consolidated Capital to Risk-Weighted Assets Ratio (CRAR) of 14.88% and a non-performing loan (NPL) ratio of 2.42% in 2025.
 
-Together, these indicators give an overview of the bank's financial position, asset quality and capital adequacy. Its reported CRAR, in particular, is a useful starting point for examining compliance with Basel III capital requirements. Whether the bank can keep adequate regulatory capital while expanding its lending and other activities is therefore central to judging its overall financial strength (Eastern Bank PLC, 2025).
+Together, these indicators give an overview of the bank's financial position, asset quality and capital adequacy. Its reported CRAR, in particular, is a useful starting point for examining compliance with Basel III capital requirements. Whether the bank can keep adequate regulatory capital while expanding its lending and other activities is therefore central to judging its overall financial strength (Eastern Bank PLC, n.d.).
 
 <!-- §2.2 -->
 ## 2.2 Competitive Environment
